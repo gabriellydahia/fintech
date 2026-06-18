@@ -1,0 +1,7 @@
+/* Configurações básicas exigidas para separação de HTML e CSS */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
